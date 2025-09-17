@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FinGoals — Primeros pasos financieros para recién egresados</title>
+  <meta name="description" content="FinGoals guía a jóvenes recién egresados para dar sus primeros pasos financieros con claridad: checklist, aprendizajes simples y acciones concretas." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .bg-grid {
+      background-image: radial-gradient(rgba(0,0,0,0.06) 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+    .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,0.7); }
+  </style>
+</head>
+<body class="antialiased text-slate-800 bg-white">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/70 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-2">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white font-bold">FG</span>
+        <span class="text-lg font-semibold">FinGoals</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#como-funciona" class="hover:text-indigo-600">Cómo funciona</a>
+        <a href="#beneficios" class="hover:text-indigo-600">Beneficios</a>
+        <a href="#galeria" class="hover:text-indigo-600">Galería</a>
+        <a href="#faq" class="hover:text-indigo-600">FAQ</a>
+        <a href="#contacto" class="inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2 font-medium text-white hover:bg-indigo-700 transition">Quiero empezar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="relative overflow-hidden">
+    <!-- Fondo -->
+    <div class="absolute inset-0 -z-10">
+      <img src="https://plus.unsplash.com/premium_photo-1661749722789-cb1f4b34da99?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+           alt="Jóvenes planificando finanzas" class="h-full w-full object-cover object-center opacity-80">
+      <div class="absolute inset-0 bg-gradient-to-b from-white/80 via-white/70 to-white"></div>
+    </div>
+
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-16 pb-20">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
+            Primeros pasos financieros, <span class="text-indigo-600">sin miedo y paso a paso</span>
+          </h1>
+          <p class="mt-5 text-lg text-slate-700">
+            FinGoals te guía con una <strong>checklist simple y accionable</strong> para crear tu colchón,
+            automatizar el ahorro y empezar a invertir — pensado para recién egresados.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="#contacto" class="inline-flex items-center justify-center rounded-xl bg-indigo-600 px-6 py-3 text-white font-medium shadow hover:bg-indigo-700 transition">
+              Empezar ahora
+            </a>
+            <a href="#como-funciona" class="inline-flex items-center justify-center rounded-xl bg-white px-6 py-3 text-indigo-700 font-medium shadow ring-1 ring-slate-200 hover:ring-indigo-200 transition">
+              Ver cómo funciona
+            </a>
+          </div>
+          <p class="mt-4 text-sm text-slate-600">¿Dudas? Escríbenos: <a href="mailto:vanessatesa@gmail.com" class="text-indigo-600 underline">vanessatesa@gmail.com</a></p>
+        </div>
+
+        <!-- Tarjeta con imagen secundaria -->
+        <div class="relative">
+          <div class="glass rounded-2xl shadow-xl border border-white/50 p-5">
+            <img src="https://images.unsplash.com/photo-1579900543006-7b1d7c71c9e5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                 alt="Persona revisando finanzas con el móvil"
+                 class="rounded-xl h-72 w-full object-cover">
+            <div class="mt-4 grid grid-cols-3 gap-3 text-center">
+              <div class="rounded-lg bg-white p-3 shadow-sm">
+                <p class="text-xs text-slate-500">Paso 1</p>
+                <p class="text-sm font-semibold">Colchón</p>
+              </div>
+              <div class="rounded-lg bg-white p-3 shadow-sm">
+                <p class="text-xs text-slate-500">Paso 2</p>
+                <p class="text-sm font-semibold">Automatiza 5–10%</p>
+              </div>
+              <div class="rounded-lg bg-white p-3 shadow-sm">
+                <p class="text-xs text-slate-500">Paso 3</p>
+                <p class="text-sm font-semibold">Invierte básico</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo funciona -->
+  <section id="como-funciona" class="py-16 bg-grid">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl font-bold">Cómo funciona FinGoals</h2>
+        <p class="mt-3 text-slate-600">Un flujo claro para empezar sin abrumarte. En 15 minutos defines metas, conoces tus pasos y te llevas una hoja de ruta.</p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-slate-200 p-6 bg-white shadow-sm">
+          <div class="h-10 w-10 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold">1</div>
+          <h3 class="mt-5 font-semibold text-lg">Define tu objetivo</h3>
+          <p class="mt-2 text-slate-600 text-sm">Independizarte, estudiar un máster, empezar a invertir… selecciona tu meta y tu situación actual.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 p-6 bg-white shadow-sm">
+          <div class="h-10 w-10 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold">2</div>
+          <h3 class="mt-5 font-semibold text-lg">Checklist simple</h3>
+          <p class="mt-2 text-slate-600 text-sm">Recibe 3–5 pasos accionables (colchón, automatización, cuenta de inversión) explicados en lenguaje claro.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 p-6 bg-white shadow-sm">
+          <div class="h-10 w-10 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold">3</div>
+          <h3 class="mt-5 font-semibold text-lg">Marca y avanza</h3>
+          <p class="mt-2 text-slate-600 text-sm">Marca pasos completados, desbloquea logros y recibe el siguiente nivel cuando estés listo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section id="beneficios" class="py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl font-bold">Hecho para recién egresados</h2>
+          <ul class="mt-6 space-y-4 text-slate-700">
+            <li class="flex gap-3">
+              <span class="mt-1 h-6 w-6 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center">✓</span>
+              <span><strong>Claro y accionable:</strong> sin jerga. Solo pasos que puedes completar esta semana.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="mt-1 h-6 w-6 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center">✓</span>
+              <span><strong>Local y realista:</strong> pensado para la realidad de España (alquiler, sueldo de entrada, impuestos).</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="mt-1 h-6 w-6 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center">✓</span>
+              <span><strong>Motivación constante:</strong> logros, progreso visual y recordatorios opcionales.</span>
+            </li>
+          </ul>
+          <div class="mt-8">
+            <a href="#contacto" class="inline-flex items-center rounded-xl bg-indigo-600 px-6 py-3 text-white font-medium shadow hover:bg-indigo-700 transition">Reservar mi acceso</a>
+          </div>
+        </div>
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1537849244241-351b40016963?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D-"
+               alt="Cuaderno con checklist para objetivos financieros"
+               class="rounded-2xl shadow-lg w-full h-80 object-cover">
+          <div class="absolute -bottom-6 -left-6 hidden md:block">
+            <img src="https://images.unsplash.com/photo-1653378972336-103e1ea62721?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                 alt="Joven revisando su presupuesto"
+                 class="rounded-xl shadow-xl w-52 h-36 object-cover border-4 border-white">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section id="galeria" class="py-16 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold">Momentos FinGoals</h2>
+      <p class="mt-2 text-slate-600">Visualiza tus avances y mantén el foco en tus metas.</p>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <img src="https://plus.unsplash.com/premium_photo-1661749722789-cb1f4b34da99?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+             alt="Equipo pensando objetivos financieros" class="rounded-xl h-48 w-full object-cover">
+        <img src="https://images.unsplash.com/photo-1579900543006-7b1d7c71c9e5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+             alt="Persona con móvil y finanzas" class="rounded-xl h-48 w-full object-cover">
+        <img src="https://images.unsplash.com/photo-1537849244241-351b40016963?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D-"
+             alt="Checklist de metas financieras" class="rounded-xl h-48 w-full object-cover">
+        <img src="https://images.unsplash.com/photo-1653378972336-103e1ea62721?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+             alt="Joven concentrado en su presupuesto" class="rounded-xl h-48 w-full object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-16">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center">Preguntas frecuentes</h2>
+      <div class="mt-8 space-y-6">
+        <details class="rounded-xl border border-slate-200 p-4">
+          <summary class="font-semibold cursor-pointer">¿Necesito saber de finanzas para usar FinGoals?</summary>
+          <p class="mt-2 text-slate-600">No. Está pensado para principiantes: explicaciones claras, cero jerga y pasos guiados.</p>
+        </details>
+        <details class="rounded-xl border border-slate-200 p-4">
+          <summary class="font-semibold cursor-pointer">¿FinGoals me dirá en qué invertir?</summary>
+          <p class="mt-2 text-slate-600">Te orienta en <em>primeros pasos</em> (colchón, automatización, inversión básica) y cómo comparar opciones. Tú decides con información.</p>
+        </details>
+        <details class="rounded-xl border border-slate-200 p-4">
+          <summary class="font-semibold cursor-pointer">¿Tiene costo?</summary>
+          <p class="mt-2 text-slate-600">Lanzaremos una versión gratuita para validar. Te avisaremos por email cuando esté lista.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto / Formulario -->
+  <section id="contacto" class="py-16 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl font-bold">Solicita tu acceso a FinGoals</h2>
+        <p class="mt-2 text-slate-600">Déjanos tus datos y te enviaremos tu checklist personalizada de “Primeros pasos financieros”.</p>
+      </div>
+
+      <form id="fg-form" class="mt-8 grid grid-cols-1 gap-6 rounded-2xl bg-white p-6 shadow border border-slate-200">
+        <!-- Honeypot anti-spam -->
+        <div class="hidden">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company" autocomplete="off" />
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label for="name" class="block text-sm font-medium text-slate-700">Nombre completo</label>
+            <input id="name" name="name" type="text" required
+                   class="mt-1 w-full rounded-xl border-slate-300 focus:border-indigo-500 focus:ring-indigo-500" placeholder="Tu nombre" />
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium text-slate-700">Email</label>
+            <input id="email" name="email" type="email" required
+                   class="mt-1 w-full rounded-xl border-slate-300 focus:border-indigo-500 focus:ring-indigo-500" placeholder="tuemail@dominio.com" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label for="status" class="block text-sm font-medium text-slate-700">Tu situación</label>
+            <select id="status" name="status" required
+                    class="mt-1 w-full rounded-xl border-slate-300 focus:border-indigo-500 focus:ring-indigo-500">
+              <option value="">Selecciona…</option>
+              <option>Recién egresado sin empleo</option>
+              <option>Primer empleo</option>
+              <option>Freelance</option>
+              <option>Buscando prácticas</option>
+            </select>
+          </div>
+          <div>
+            <label for="goal" class="block text-sm font-medium text-slate-700">Meta principal</label>
+            <select id="goal" name="goal" required
+                    class="mt-1 w-full rounded-xl border-slate-300 focus:border-indigo-500 focus:ring-indigo-500">
+              <option value="">Selecciona…</option>
+              <option>Crear fondo de emergencia</option>
+              <option>Automatizar ahorro 5–10%</option>
+              <option>Empezar a invertir (básico)</option>
+              <option>Planificar estudios / máster</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="message" class="block text-sm font-medium text-slate-700">Cuéntanos brevemente tu situación</label>
+          <textarea id="message" name="message" rows="4" required
+                    class="mt-1 w-full rounded-xl border-slate-300 focus:border-indigo-500 focus:ring-indigo-500"
+                    placeholder="Ej.: tengo mi primer sueldo y quiero saber cómo empezar…"></textarea>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <input id="consent" name="consent" type="checkbox" required
+                 class="mt-1 h-5 w-5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" />
+          <label for="consent" class="text-sm text-slate-600">
+            Acepto ser contactad@ por FinGoals al email indicado para recibir mi checklist.
+          </label>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 sm:items-center">
+          <button type="submit"
+                  class="inline-flex items-center justify-center rounded-xl bg-indigo-600 px-6 py-3 text-white font-medium shadow hover:bg-indigo-700 transition">
+            Enviar solicitud
+          </button>
+          <p class="text-sm text-slate-500">O escríbenos a <a class="text-indigo-600 underline" href="mailto:vanessatesa@gmail.com">vanessatesa@gmail.com</a></p>
+        </div>
+
+        <!-- Alertas -->
+        <div id="form-alert" class="hidden mt-2 text-sm"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 py-10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-6 items-center">
+      <p class="text-slate-500 text-sm">© <span id="year"></span> FinGoals. Todos los derechos reservados.</p>
+      <div class="md:text-right text-sm text-slate-600">
+        Contacto: <a href="mailto:vanessatesa@gmail.com" class="text-indigo-600 underline">vanessatesa@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script>
+    // ⚠️ Cambia esta constante por tu endpoint real cuando lo tengas.
+    // Debe aceptar JSON por POST. Ejemplo: "https://tu-dominio.com/api/contact"
+    const ENDPOINT_URL = "https://example.com/api/contact";
+
+    // Año dinámico
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('fg-form');
+    const alertBox = document.getElementById('form-alert');
+
+    function showAlert(message, type = "success") {
+      alertBox.className = "mt-2 text-sm rounded-lg px-3 py-2 " + (type === "success"
+        ? "bg-emerald-50 text-emerald-700 border border-emerald-200"
+        : "bg-rose-50 text-rose-700 border border-rose-200");
+      alertBox.textContent = message;
+      alertBox.classList.remove('hidden');
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      // Honeypot
+      if (form.company && form.company.value.trim() !== "") {
+        showAlert("Error de validación.", "error");
+        return;
+      }
+
+      const formData = {
+        name: form.name.value.trim(),
+        email: form.email.value.trim(),
+        status: form.status.value,
+        goal: form.goal.value,
+        message: form.message.value.trim(),
+        consent: form.consent.checked,
+        source: "FinGoals Landing v1"
+      };
+
+      if (!formData.consent) {
+        showAlert("Debes aceptar el consentimiento para continuar.", "error");
+        return;
+      }
+
+      try {
+        const res = await fetch(ENDPOINT_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(formData)
+        });
+
+        if (!res.ok) {
+          const text = await res.text().catch(() => "");
+          throw new Error(text || "No se pudo enviar el formulario.");
+        }
+
+        showAlert("¡Gracias! Hemos recibido tu solicitud. Te contactaremos pronto.");
+        form.reset();
+      } catch (err) {
+        showAlert("Ups, hubo un problema al enviar. Verifica tu conexión o inténtalo más tarde.", "error");
+        console.error(err);
+      }
+    });
+  </script>
+</body>
+</html>
